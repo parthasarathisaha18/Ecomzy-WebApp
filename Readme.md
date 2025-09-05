@@ -29,7 +29,7 @@ yaml
 ### 1️⃣ Clone this repository
 
 ```bash
-git clone https://github.com/dibendughosal/Ecomzy.git
+git clone https://github.com/parthasarathisaha18/Ecomzy-WebApp/tree/main
 cd Ecomzy
 2️⃣ Install dependencies
 bash
