@@ -97,6 +97,6 @@ GET     /api/user/me       Get current user by token
 
 
 🙌 Author
-Dibendu Ghosal
+Partha Sarathi Saha
 
 Made with ❤️ for learning & building.
